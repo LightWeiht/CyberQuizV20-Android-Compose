@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CyberQuiz V20</string>
+
+    <!-- Розширена база питань вікторини (Пункти 1, 8) -->
+    <string name="question_https">Протокол HTTPS використовує шифрування TLS для захисту передачі даних?</string>
+    <string name="question_hsts">Заголовок HSTS дозволяє браузеру автоматично переходити на незахищений HTTP?</string>
+    <string name="question_xss">Атака XSS полягає у впровадженні шкідливого сценарію на вебсторінку?</string>
+    <string name="question_csp">Політика Content-Security-Policy (CSP) допомагає протидіяти атакам XSS?</string>
+    <string name="question_clickjacking">Заголовок X-Frame-Options захищає вебсайт від атак клікджекінгу?</string>
+    <string name="question_git_dvcs">Система контролю версій Git належить до централізованих систем?</string>
+    <string name="question_adb">Інтерфейс ADB використовується для налагодження Android-застосунків?</string>
+    <string name="question_compose">У Jetpack Compose складові функції позначаються анотацією @Composable?</string>
+    <string name="question_port_https">Стандартним TCP-портом для протоколу HTTPS є порт 80?</string>
+    <string name="question_mitm">Атака Man-in-the-Middle передбачає перехоплення трафіку між клієнтом і сервером?</string>
+
+    <!-- Варіанти відповідей та сповіщення (Пункти 1, 2, 3) -->
+    <string name="answer_true">Правда</string>
+    <string name="answer_false">Неправда</string>
+    <string name="correct_toast">Правильно!</string>
+    <string name="incorrect_toast">Неправильно!</string>
+    <string name="answer_result_true">Відповідь: Правда</string>
+    <string name="answer_result_false">Відповідь: Неправда</string>
+
+    <!-- Навігація та статистика (Пункти 5, 7) -->
+    <string name="prev_question_desc">Попереднє питання</string>
+    <string name="next_question_desc">Наступне питання</string>
+    <string name="score_format">Рахунок: %1$d / %2$d</string>
+    <string name="remaining_format">Залишилось питань: %1$d</string>
+    <string name="quiz_finished">Вікторину завершено!
+Ваш результат: %1$d з %2$d</string>
+    <string name="restart_quiz">Пройти ще раз</string>
+</resources>
